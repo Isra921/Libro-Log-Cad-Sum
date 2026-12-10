@@ -7,7 +7,7 @@
       "Porque los costos de transporte representan uno de los mayores porcentajes del costo logístico total.",
       "Porque el transporte define el precio de la materia prima.",
       "Porque el transporte sustituye al almacén.",
-      "Porque el transporte solo se usa en exportaciones."
+      "Porque el transporte sólo se usa en exportaciones."
     ],
     "answer": "Porque los costos de transporte representan uno de los mayores porcentajes del costo logístico total.",
     "explicacion": "Al ser uno de los costos más altos, gestionarlo bien mejora directamente la rentabilidad."
@@ -100,8 +100,8 @@
     "question": "¿Qué caracteriza al transporte multimodal?",
     "options": [
       "Usa dos o más medios de transporte para mover la mercancía, normalmente en la misma unidad de carga o contenedor.",
-      "Usa un solo medio de transporte en todo el trayecto.",
-      "Solo se utiliza para envíos nacionales urgentes.",
+      "Usa un sólo medio de transporte en todo el trayecto.",
+      "Sólo se utiliza para envíos nacionales urgentes.",
       "Siempre es más rápido que el transporte aéreo."
     ],
     "answer": "Usa dos o más medios de transporte para mover la mercancía, normalmente en la misma unidad de carga o contenedor.",
@@ -149,6 +149,6 @@
       "Nunca: el transporte aéreo siempre es más barato."
     ],
     "answer": "Cuando el volumen es grande, el plazo permite varios días de tránsito y se busca un bajo costo por unidad.",
-    "explicacion": "El tramo marítimo ofrece gran capacidad y bajo costo; el aéreo solo se justifica por urgencia o alto valor."
+    "explicacion": "El tramo marítimo ofrece gran capacidad y bajo costo; el aéreo sólo se justifica por urgencia o alto valor."
   }
 ]

@@ -54,9 +54,9 @@
     "question": "La cadena de suministro integra a:",
     "options": [
       "Proveedores, fabricantes y clientes.",
-      "Solo el transporte y los inventarios.",
+      "Sólo el transporte y los inventarios.",
       "Únicamente los almacenes de la empresa.",
-      "Solo el área de ventas."
+      "Sólo el área de ventas."
     ],
     "answer": "Proveedores, fabricantes y clientes.",
     "explicacion": "Integrar a proveedores, fabricantes y clientes es lo que le da su visión integral."
@@ -74,9 +74,9 @@
     "question": "En el ejemplo del algodón, ¿qué abarca la cadena de suministro?",
     "options": [
       "Desde el cultivo del algodón hasta que una camisa llega al consumidor.",
-      "Solo el traslado del algodón de la bodega a la planta.",
+      "Sólo el traslado del algodón de la bodega a la planta.",
       "Únicamente la confección de la camisa.",
-      "Solo la venta de la camisa en tienda."
+      "Sólo la venta de la camisa en tienda."
     ],
     "answer": "Desde el cultivo del algodón hasta que una camisa llega al consumidor.",
     "explicacion": "La cadena de suministro cubre el recorrido completo, del cultivo al consumidor."

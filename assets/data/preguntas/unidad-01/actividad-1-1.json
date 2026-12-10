@@ -17,7 +17,7 @@
     "type": "verdadero_falso",
     "statement": "El propósito principal de la logística es únicamente transportar mercancías.",
     "answer": false,
-    "explicacion": "Su propósito es coordinar cada una de las actividades necesarias para que el cliente reciba exactamente lo que necesita; el transporte es solo una parte."
+    "explicacion": "Su propósito es coordinar cada una de las actividades necesarias para que el cliente reciba exactamente lo que necesita; el transporte es sólo una parte."
   },
   {
     "id": 3,
@@ -74,7 +74,7 @@
     "question": "Una empresa entrega un pedido de uniformes escolares completos antes del inicio del ciclo escolar, en la cantidad solicitada y sin defectos. ¿Qué está logrando?",
     "options": [
       "Cumplir los objetivos logísticos.",
-      "Solo reducir sus costos de transporte.",
+      "Sólo reducir sus costos de transporte.",
       "Aumentar sus inventarios de producto terminado.",
       "Cambiar su cadena tradicional por una digital."
     ],

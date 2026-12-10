@@ -48,6 +48,15 @@
   text-align: justify;
 }
 
+.au-texto:last-child {
+  margin-bottom: 0;
+}
+
+.au-docente__info {
+  min-width: 0;
+  width: 100%;
+}
+
 .au-texto strong,
 .au-areas__titulo {
   color: var(--text-light);

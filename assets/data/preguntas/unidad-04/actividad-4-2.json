@@ -97,7 +97,7 @@
   {
     "id": 9,
     "type": "opcion_multiple",
-    "question": "Un camión debe entregar en cinco tiendas de la Ciudad de México; dos de ellas solo reciben de 6:00 a 8:00 a. m. ¿Qué conviene hacer?",
+    "question": "Un camión debe entregar en cinco tiendas de la Ciudad de México; dos de ellas sólo reciben de 6:00 a 8:00 a. m. ¿Qué conviene hacer?",
     "options": [
       "Programar primero esas dos tiendas, respetando su ventana de entrega.",
       "Entregar en el mismo orden en que se cargó el camión.",

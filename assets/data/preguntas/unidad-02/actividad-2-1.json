@@ -10,7 +10,7 @@
       "Oficina encargada de negociar los precios de compra con los proveedores de tela."
     ],
     "answer": "Instalación destinada a recibir, organizar, cuidar, controlar y surtir los productos primarios requeridos para el desarrollo de un artículo.",
-    "explicacion": "El almacén no solo guarda: recibe, organiza, cuida, controla y surte los materiales que necesita la producción."
+    "explicacion": "El almacén no sólo guarda: recibe, organiza, cuida, controla y surte los materiales que necesita la producción."
   },
   {
     "id": 2,
@@ -122,7 +122,7 @@
     "question": "Si el almacén no realiza la inspección de calidad en la recepción, ¿qué ocurre con mayor probabilidad en corte y confección?",
     "options": [
       "Se generan mermas, porque la tela defectuosa se detecta hasta que ya fue cortada.",
-      "No hay efecto alguno: la calidad solo importa al final del proceso.",
+      "No hay efecto alguno: la calidad sólo importa al final del proceso.",
       "Se reduce el costo total, porque se ahorra el tiempo de inspección.",
       "Se acelera la producción sin ninguna consecuencia."
     ],

@@ -9,7 +9,7 @@
 // ==========================================================================
 (function () {
     const ID_VENTANA = 'autores';
-    const RUTA_DATOS = 'assets/data/autores.json?v=20261014_autores';
+    const RUTA_DATOS = 'assets/data/autores.json?v=20261209_autores';
     const { el, icono } = VentanaModal;
 
     function nombreCompleto(persona) {

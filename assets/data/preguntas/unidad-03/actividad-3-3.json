@@ -134,7 +134,7 @@
       "Un almacén con exceso de espacio libre."
     ],
     "answer": "Una etapa más lenta que las demás que limita la producción de toda la línea.",
-    "explicacion": "La línea avanza solo al ritmo de su etapa más lenta; por eso los procesos deben sincronizarse."
+    "explicacion": "La línea avanza sólo al ritmo de su etapa más lenta; por eso los procesos deben sincronizarse."
   },
   {
     "id": 12,

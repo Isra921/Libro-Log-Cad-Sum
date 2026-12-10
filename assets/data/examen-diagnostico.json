@@ -34,7 +34,7 @@
       "opciones": [
         { "id": "a", "texto": "La logística administra operaciones internas y flujos de transporte/inventario, mientras que la cadena de suministro integra a toda la red de proveedores, fabricantes y clientes." },
         { "id": "b", "texto": "Son sinónimos exactos y no guardan ninguna distinción conceptual." },
-        { "id": "c", "texto": "La cadena de suministro solo abarca el almacén de materias primas." },
+        { "id": "c", "texto": "La cadena de suministro sólo abarca el almacén de materias primas." },
         { "id": "d", "texto": "La logística es exclusiva del comercio marítimo internacional." }
       ],
       "respuestaCorrecta": "a"
@@ -104,7 +104,7 @@
       "opciones": [
         { "id": "a", "texto": "Requiere lectura óptica individual y directa a corta distancia." },
         { "id": "b", "texto": "Permite lecturas masivas y automáticas por radiofrecuencia sin necesidad de contacto visual directo ni abrir cajas." },
-        { "id": "c", "texto": "Solo funciona en etiquetas de papel kraft." },
+        { "id": "c", "texto": "Sólo funciona en etiquetas de papel kraft." },
         { "id": "d", "texto": "No requiere ningún tipo de antena receptora." }
       ],
       "respuestaCorrecta": "b"

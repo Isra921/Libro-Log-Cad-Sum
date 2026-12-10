@@ -15,12 +15,12 @@
       "tipo": "docente",
       "personas": [
         {
-          "grado": "Prof. Ing.",
+          "grado": "Ing.",
           "nombre": "Javier Morales Rosas",
           "correo": "jmoralesro@ipn.mx",
           "foto": "assets/img/Javier_Morales_Rosas.png",
           "semblanza": [
-            "El profesor e ingeniero Javier Morales Rosas es un académico y especialista en ingeniería textil, educación tecnológica, gestión académica y vinculación industrial, con más de 23 años de trayectoria docente en la Escuela Superior de Ingeniería Textil (ESIT) del Instituto Politécnico Nacional (IPN). Se ha desempeñado como subdirector académico interino de la ESIT y presidente del Colegio Nacional de Ingenieros Textiles, impulsando el fortalecimiento de la educación superior, la innovación tecnológica y la colaboración entre los sectores académico e industrial. Su experiencia comprende la enseñanza de mecánica de fluidos, diseño de mecanismos por computadora y programación, así como actividades de investigación relacionadas con la tecnología textil, la sustentabilidad ambiental y la innovación educativa. Asimismo, cuenta con más de 15 años de experiencia en gestión pública educativa, destacando su labor durante una década como responsable de tecnologías de la información, desde donde contribuyó al desarrollo de infraestructura tecnológica y a la mejora de los procesos institucionales. Su trayectoria refleja un compromiso con la formación de profesionales, el desarrollo tecnológico y el fortalecimiento de la competitividad de la industria textil mexicana."
+            "Es especialista en ingeniería textil y cuenta con más de 23 años de experiencia docente en la Escuela Superior de Ingeniería Textil (ESIT) del Instituto Politécnico Nacional. Es subdirector académico interino de la ESIT y presidente del Colegio Nacional de Ingenieros Textiles, cargos desde los que impulsó la colaboración entre la academia y la industria. Cuenta con más de 15 años de experiencia en gestión pública educativa, diez de ellos como responsable de tecnologías de la información. Ha impartido cursos de mecánica de fluidos, diseño de mecanismos por computadora y programación, y ha realizado actividades de investigación en tecnología textil, sustentabilidad ambiental e innovación educativa."
           ]
         },
         {
@@ -29,16 +29,21 @@
           "correo": "edfrancom@ipn.mx",
           "foto": "assets/img/Edgardo_Adrian_Franco_Martinez.png",
           "semblanza": [
-            "Doctor en educación por el Centro Universitario de España y México, maestro en ciencias de la computación por el CINVESTAV-IPN e ingeniero en sistemas computacionales por la ESCOM-IPN, cuenta con experiencia en docencia, consultoría y gestión de sistemas. Desde 2010 se desempeña como profesor de ciencias de la computación en la ESCOM-IPN, donde ha dirigido más de 35 trabajos terminales y ocupado cargos de coordinación académica y jefaturas departamentales. Su trayectoria incluye la coordinación del club de algoritmia, la organización de concursos y la formación de más de 100 equipos para el International Collegiate Programming Contest (ICPC), con participación en finales mundiales y reconocimientos como entrenador en México y Centroamérica. Asimismo, ha sido mentor de proyectos estudiantiles premiados, entre ellos el ganador nacional de Imagine Cup 2015 en la categoría Ciudadanía Global, y coordina el proyecto Aprende ESCOM IPN desde 2022."
+            "Es doctor en educación por el Centro Universitario de España y México, maestro en ciencias de la computación por el CINVESTAV-IPN e ingeniero en sistemas computacionales por la ESCOM-IPN. Cuenta con experiencia en docencia, consultoría y gestión de sistemas.",
+            "Desde 2010 es profesor de ciencias de la computación en la ESCOM, donde ha dirigido más de 35 trabajos terminales y ha ocupado cargos de coordinación académica y jefatura departamental. Ha coordinado el club de algoritmia y ha participado en la organización de concursos de programación. Ha preparado a más de 100 equipos para el International Collegiate Programming Contest (ICPC), algunos de los cuales han llegado a finales mundiales. Su labor como entrenador ha sido reconocida en México y Centroamérica.",
+            "También fue mentor del equipo que ganó la etapa nacional de Imagine Cup 2015 en la categoría de Ciudadanía Global. Desde 2022 coordina el proyecto Aprende ESCOM IPN."
           ]
         },
         {
-          "grado": "Doctor en Educación",
+          "grado": "D. en E.",
           "nombre": "Israel Salas Ramírez",
           "correo": "isalasr@ipn.mx",
           "foto": "assets/img/Israel_Salas_Ramirez.png",
           "semblanza": [
-            "Doctor y maestro en ciencias de la educación e ingeniero en comunicaciones y electrónica por la ESIME Zacatenco del IPN. Es docente de la Escuela Superior de Cómputo del Instituto Politécnico Nacional, con amplia trayectoria en las asignaturas de sistemas operativos, aplicaciones para comunicaciones en red y arquitectura de computadoras. Ha trabajado como responsable de unidades de informática y en la generación de proyectos de inversión tecnológica."
+            "Es doctor y maestro en ciencias de la educación e ingeniero en comunicaciones y electrónica por la ESIME Zacatenco del IPN. Es docente de tiempo completo en la Escuela Superior de Cómputo (ESCOM) del Instituto Politécnico Nacional. Está adscrito a la Academia de Ingeniería en Sistemas Computacionales de la ESCOM. Ha impartido Sistemas operativos, Aplicaciones para comunicaciones en red y Arquitectura de computadoras.",
+            "Ha sido responsable de unidades de informática y ha desarrollado proyectos de inversión tecnológica. Como director de trabajos terminales, ha asesorado proyectos de aplicaciones web y móviles, gestión académica y visión por computadora.",
+            "Entre sus áreas de interés destacan la inteligencia artificial aplicada a la salud y el desarrollo de simuladores médicos. Su interés por la neurociencia educativa orienta el diseño de actividades que favorecen la atención, la memoria y el aprendizaje. Ha desarrollado plataformas virtuales y participado en la elaboración de polilibros académicos.",
+            "Su producción didáctica abarca la computación, la metodología de la investigación, la estadística, el turismo y la logística textil. En su labor docente promueve la innovación educativa, la formación ética y el uso responsable de la tecnología."
           ],
           "areas": [
             "Sistemas operativos",

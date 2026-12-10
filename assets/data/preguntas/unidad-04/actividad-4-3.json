@@ -28,7 +28,7 @@
   {
     "id": 3,
     "type": "opcion_multiple",
-    "question": "Una empresa trae una máquina de bordado de Alemania solo para exhibirla en una feria y después regresarla. ¿Qué régimen aplica?",
+    "question": "Una empresa trae una máquina de bordado de Alemania sólo para exhibirla en una feria y después regresarla. ¿Qué régimen aplica?",
     "options": [
       "Temporal",
       "Definitivo",

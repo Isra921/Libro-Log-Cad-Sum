@@ -153,7 +153,7 @@
       "Es ineficiente, porque gasta recursos de control en artículos de bajo valor.",
       "Es correcto, porque todos los artículos valen lo mismo.",
       "Es correcto, porque las etiquetas son de categoría A.",
-      "Es indiferente, ya que el método ABC solo aplica a productos terminados."
+      "Es indiferente, ya que el método ABC sólo aplica a productos terminados."
     ],
     "answer": "Es ineficiente, porque gasta recursos de control en artículos de bajo valor.",
     "explicacion": "El ABC existe precisamente para no gastar el mismo esfuerzo en todo."

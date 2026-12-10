@@ -112,18 +112,18 @@
     "type": "opcion_multiple",
     "question": "¿Cómo ayuda Kanban a evitar que se acumulen prendas a medio coser en una línea de confección?",
     "options": [
-      "Cada estación produce solo cuando el proceso siguiente lo solicita con una tarjeta.",
+      "Cada estación produce sólo cuando el proceso siguiente lo solicita con una tarjeta.",
       "Obliga a todas las estaciones a trabajar al máximo de su capacidad.",
       "Elimina la necesidad de controlar el inventario en proceso.",
       "Permite que cada estación decida cuánto producir sin coordinarse."
     ],
-    "answer": "Cada estación produce solo cuando el proceso siguiente lo solicita con una tarjeta.",
-    "explicacion": "Al producir solo lo solicitado, Kanban evita la sobreproducción y reduce el material en proceso (WIP)."
+    "answer": "Cada estación produce sólo cuando el proceso siguiente lo solicita con una tarjeta.",
+    "explicacion": "Al producir sólo lo solicitado, Kanban evita la sobreproducción y reduce el material en proceso (WIP)."
   },
   {
     "id": 11,
     "type": "completar_oracion",
-    "question": "Kanban reduce el material en proceso, conocido como _____, porque solo se elabora lo que el siguiente _____ solicita.",
+    "question": "Kanban reduce el material en proceso, conocido como _____, porque sólo se elabora lo que el siguiente _____ solicita.",
     "wordBank": [
       "WIP",
       "OTIF",
@@ -144,14 +144,14 @@
       "El cliente hace un pedido",
       "Confección usa prendas cortadas y libera una tarjeta",
       "La tarjeta autoriza a corte a reponer",
-      "Corte produce solo lo indicado en la tarjeta"
+      "Corte produce sólo lo indicado en la tarjeta"
     ],
     "answer": [
       "El cliente hace un pedido",
       "Confección usa prendas cortadas y libera una tarjeta",
       "La tarjeta autoriza a corte a reponer",
-      "Corte produce solo lo indicado en la tarjeta"
+      "Corte produce sólo lo indicado en la tarjeta"
     ],
-    "explicacion": "En Kanban la demanda \"jala\" la producción: el proceso siguiente pide y el anterior repone solo lo que se consumió."
+    "explicacion": "En Kanban la demanda \"jala\" la producción: el proceso siguiente pide y el anterior repone sólo lo que se consumió."
   }
 ]
