@@ -58,10 +58,10 @@ document.addEventListener('DOMContentLoaded', () => {
         feedbackCubicaje4.innerHTML = `
           <i class="fas fa-check-circle fa-2x"></i>
           <div>
-            <strong>¡Cálculo de Cubicaje y Flete 100% Exacto!</strong><br>
-            • <strong>Volumen Total: 64.0 m³</strong> (llena un contenedor marítimo de 40' High Cube o una caja seca de 53').<br>
-            • <strong>Peso Volumétrico Aéreo: 10,667 kg</strong> (frente a 8,000 kg de peso real en báscula).<br>
-            • <strong>Peso Tasable: 10,667 kg</strong>. La aerolínea cobrará por volumen y no por peso, haciendo que el flete aéreo sea extremadamente costoso para prendas abultadas.
+            <strong>¡Cálculo de cubicaje y flete 100% exacto!</strong><br>
+            • <strong>Volumen total: 64.0 m³</strong> (llena un contenedor marítimo de 40' High Cube o una caja seca de 53').<br>
+            • <strong>Peso volumétrico aéreo: 10,667 kg</strong> (frente a 8,000 kg de peso real en báscula).<br>
+            • <strong>Peso tasable: 10,667 kg</strong>. La aerolínea cobrará por volumen y no por peso, haciendo que el flete aéreo sea extremadamente costoso para prendas abultadas.
           </div>
         `;
         document.getElementById('step-btn-1').classList.add('is-completed');
@@ -72,8 +72,8 @@ document.addEventListener('DOMContentLoaded', () => {
           <div>
             <strong>Revisa tus cálculos de flete volumétrico:</strong><br>
             ${!volOk ? '• <em>Volumen:</em> 800 cajas × (0.50 m × 0.40 m × 0.40 m) = 64.0 m³.<br>' : '• <em>Volumen:</em> Correcto (64 m³).<br>'}
-            ${!aereoOk ? '• <em>Peso Volumétrico Aéreo:</em> Aplica la fórmula IATA: (50 × 40 × 40) / 6,000 = 13.333 kg por caja × 800 cajas ≈ 10,667 kg.<br>' : '• <em>Peso Volumétrico:</em> Correcto.<br>'}
-            ${!tasableOk ? '• <em>Peso Tasable:</em> En flete de carga se cobra el mayor entre el peso báscula (8,000 kg) y el peso volumétrico (10,667 kg).<br>' : '• <em>Peso Tasable:</em> Correcto.<br>'}
+            ${!aereoOk ? '• <em>Peso volumétrico aéreo:</em> Aplica la fórmula IATA: (50 × 40 × 40) / 6,000 = 13.333 kg por caja × 800 cajas ≈ 10,667 kg.<br>' : '• <em>Peso volumétrico:</em> Correcto.<br>'}
+            ${!tasableOk ? '• <em>Peso tasable:</em> En flete de carga se cobra el mayor entre el peso báscula (8,000 kg) y el peso volumétrico (10,667 kg).<br>' : '• <em>Peso tasable:</em> Correcto.<br>'}
           </div>
         `;
       }
@@ -102,7 +102,7 @@ document.addEventListener('DOMContentLoaded', () => {
         feedbackRuta.innerHTML = `
           <i class="fas fa-truck-fast fa-2x"></i>
           <div>
-            <strong>¡Estrategia Óptima Seleccionada! (Terrestre FTL Directo CDMX-Laredo-Montreal)</strong><br>
+            <strong>¡Estrategia óptima seleccionada! (terrestre FTL directo CDMX-Laredo-Montreal)</strong><br>
             • <strong>Tiempo de tránsito: ${tiempoTotal} días</strong> (ampliamente dentro de la ventana de 30 días).<br>
             • <strong>Costo del flete: $8,400 USD</strong> ($1.05 USD por chamarra).<br>
             • <strong>Ventaja clave:</strong> Servicio puerta a puerta sin transbordos marítimos ni maniobras portuarias riesgosas, eliminando el riesgo de multas por entrega tardía.
@@ -116,7 +116,7 @@ document.addEventListener('DOMContentLoaded', () => {
           feedbackRuta.innerHTML = `
             <i class="fas fa-ship fa-2x"></i>
             <div>
-              <strong>¡Incumplimiento de Contrato! Penalizaciones activadas</strong><br>
+              <strong>¡Incumplimiento de contrato! Penalizaciones activadas</strong><br>
               Debido a demoras de atraque en Veracruz y clima en el Atlántico Norte, el tiempo subió a <strong>${tiempoTotal} días</strong> (excediendo el límite de 30 días).<br>
               • Consecuencia: <strong>3 días de retraso = $1,500 USD en penalizaciones</strong> contractuales más afectación de la reputación internacional de la empresa.
             </div>
@@ -136,7 +136,7 @@ document.addEventListener('DOMContentLoaded', () => {
         feedbackRuta.innerHTML = `
           <i class="fas fa-plane-slash fa-2x"></i>
           <div>
-            <strong>Sobrecosto No Justificado: Aéreo Express ($24,500 USD)</strong><br>
+            <strong>Sobrecosto no justificado: Aéreo Express ($24,500 USD)</strong><br>
             Aunque llega en 4 días, representa más de $3.06 USD por prenda únicamente en flete, erosionando el 65% del margen de utilidad de la exportación. Sólo debe utilizarse en emergencias extremas.
           </div>
         `;
@@ -163,8 +163,8 @@ document.addEventListener('DOMContentLoaded', () => {
           <i class="fas fa-file-contract fa-2x"></i>
           <div>
             <strong>¡Excelente selección de Incoterm® 2020! (CIP Montreal / CIF)</strong><br>
-            • <strong>Transferencia de Costo:</strong> El vendedor (ESIT México) paga el flete internacional y el seguro de carga hasta Montreal.<br>
-            • <strong>Transferencia de Riesgo:</strong> El riesgo se transfiere al comprador en el momento en que la mercancía se entrega al primer transportista.<br>
+            • <strong>Transferencia de costo:</strong> El vendedor (ESIT México) paga el flete internacional y el seguro de carga hasta Montreal.<br>
+            • <strong>Transferencia de riesgo:</strong> El riesgo se transfiere al comprador en el momento en que la mercancía se entrega al primer transportista.<br>
             • <strong>Despacho aduanal de importación en Canadá:</strong> Queda a cargo del comprador canadiense, evitando que la empresa mexicana tenga que registrarse fiscalmente en Canadá.
           </div>
         `;
@@ -183,7 +183,7 @@ document.addEventListener('DOMContentLoaded', () => {
         feedbackIncoterm.innerHTML = `
           <i class="fas fa-triangle-exclamation fa-2x"></i>
           <div>
-            <strong>EXW (En Fábrica): No competitivo comercialmente</strong><br>
+            <strong>EXW (en fábrica): No competitivo comercialmente</strong><br>
             Bajo EXW, el comprador canadiense tendría que encargarse de recoger en CDMX y realizar el despacho aduanero mexicano de exportación. Grandes corporativos no aceptan este término para pedidos B2B internacionales.
           </div>
         `;
@@ -257,9 +257,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const scoreTitle = document.getElementById('u4-score-title');
     if (scoreTitle) {
-      if (puntos >= 90) scoreTitle.textContent = 'Dictamen Sobresaliente de Tráfico y Aduanas';
-      else if (puntos >= 70) scoreTitle.textContent = 'Dictamen Aprobado con Observaciones';
-      else scoreTitle.textContent = 'Dictamen en Desarrollo';
+      if (puntos >= 90) scoreTitle.textContent = 'Dictamen sobresaliente de tráfico y aduanas';
+      else if (puntos >= 70) scoreTitle.textContent = 'Dictamen aprobado con observaciones';
+      else scoreTitle.textContent = 'Dictamen en desarrollo';
     }
   }
 

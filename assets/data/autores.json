@@ -38,7 +38,13 @@
           "grado": "D. en E.",
           "nombre": "Israel Salas Ramírez",
           "correo": "isalasr@ipn.mx",
-          "foto": "assets/img/Israel_Salas_Ramirez.png"
+          "foto": "assets/img/Israel_Salas_Ramirez.png",
+          "semblanza": [
+            "Es doctor y maestro en ciencias de la educación e ingeniero en comunicaciones y electrónica por la ESIME Zacatenco del IPN. Es docente de tiempo completo en la Escuela Superior de Cómputo (ESCOM) del Instituto Politécnico Nacional. Está adscrito a la Academia de Ingeniería en Sistemas Computacionales de la ESCOM. Ha impartido Sistemas operativos, Aplicaciones para comunicaciones en red y Arquitectura de computadoras.",
+            "Ha sido responsable de unidades de informática y ha desarrollado proyectos de inversión tecnológica. Como director de trabajos terminales, ha asesorado proyectos de aplicaciones web y móviles, gestión académica y visión por computadora.",
+            "Entre sus áreas de interés destacan la inteligencia artificial aplicada a la salud y el desarrollo de simuladores médicos. Su interés por la neurociencia educativa orienta el diseño de actividades que favorecen la atención, la memoria y el aprendizaje. Ha desarrollado plataformas virtuales y participado en la elaboración de polilibros académicos.",
+            "Su producción didáctica abarca la computación, la metodología de la investigación, la estadística, el turismo y la logística textil. En su labor docente promueve la innovación educativa, la formación ética y el uso responsable de la tecnología."
+          ]
         }
       ]
     },

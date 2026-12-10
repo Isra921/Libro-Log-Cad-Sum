@@ -64,8 +64,8 @@
           "icono": "fa-gauge-high"
         },
         {
-          "tag": "Simulador y Laboratorio ESIT",
-          "reactivos": "Simulador interactivo + 4 Fases",
+          "tag": "Simulador y laboratorio ESIT",
+          "reactivos": "Simulador interactivo + 4 fases",
           "tiempo": "35 min",
           "titulo": "Simulador y caso: Empresa 'Textiles del Centro'",
           "descripcion": "Diagnóstico de cuellos de botella, sliders de trade-off de costos, auditoría numérica de pedidos reales y dictamen estratégico.",
@@ -146,8 +146,8 @@
           "icono": "fa-barcode"
         },
         {
-          "tag": "Simulador y Laboratorio ESIT",
-          "reactivos": "Simulador interactivo + 4 Fases",
+          "tag": "Simulador y laboratorio ESIT",
+          "reactivos": "Simulador interactivo + 4 fases",
           "tiempo": "35 min",
           "titulo": "Simulador y caso: Empresa 'Moda ESIT'",
           "descripcion": "Cálculo de Lote Económico EOQ con análisis de sensibilidad, prevención de mermas con PEPS y cubicaje normalizado de 8,000 prendas.",
@@ -210,8 +210,8 @@
           "icono": "fa-recycle"
         },
         {
-          "tag": "Simulador y Laboratorio ESIT",
-          "reactivos": "Simulador interactivo + 4 Fases",
+          "tag": "Simulador y laboratorio ESIT",
+          "reactivos": "Simulador interactivo + 4 fases",
           "tiempo": "35 min",
           "titulo": "Simulador y caso: Negocio 'Confecciones ESIT'",
           "descripcion": "Explosión de requerimientos netos (BOM), matriz multicriterio dinámica para 3 proveedores y negociación contractual de calidad AQL.",
@@ -265,8 +265,8 @@
           "icono": "fa-globe"
         },
         {
-          "tag": "Simulador y Laboratorio ESIT",
-          "reactivos": "Simulador interactivo + 4 Fases",
+          "tag": "Simulador y laboratorio ESIT",
+          "reactivos": "Simulador interactivo + 4 fases",
           "tiempo": "40 min",
           "titulo": "Simulador y caso: Empresa 'Exportaciones Textiles ESIT'",
           "descripcion": "Cálculo de flete volumétrico para 8,000 chamarras, simulación modal con contingencias de ruta, selección de CIP/CIF y pedimento A1.",
@@ -311,8 +311,8 @@
           "icono": "fa-network-wired"
         },
         {
-          "tag": "Simulador y Laboratorio ESIT",
-          "reactivos": "Simulador interactivo + 4 Fases",
+          "tag": "Simulador y laboratorio ESIT",
+          "reactivos": "Simulador interactivo + 4 fases",
           "tiempo": "40 min",
           "titulo": "Simulador y caso: Empresa 'Innovación Textil ESIT'",
           "descripcion": "Blueprint de arquitectura de sistemas, análisis financiero de Payback para pórticos RFID y simulación de red omnicanal para entrega en 24h.",

@@ -93,7 +93,7 @@
               <span class="sim-stage-badge"><i class="fas fa-calculator"></i> Fase 1 de 4</span>
               <h3 class="sim-stage-title">Optimización de inventario: modelo de lote económico (EOQ)</h3>
               <p class="sim-stage-desc">
-                El lote óptimo de pedido $Q^*$ es aquel que minimiza la suma anual del costo de emitir órdenes y el costo de mantener inventario en bodega. Resuelve los parámetros para la tela de algodón de Moda ESIT:
+                El lote óptimo de pedido <em>Q*</em> es aquel que minimiza la suma anual del costo de emitir órdenes y el costo de mantener inventario en bodega. Resuelve los parámetros para la tela de algodón de Moda ESIT:
               </p>
             </div>
 
@@ -143,7 +143,7 @@
                 <span class="sim-badge sim-badge--info">Simulación en tiempo real</span>
               </h4>
               <p style="font-size: 0.85rem; color: var(--text-soft); margin-bottom: 14px;">
-                Mueve los deslizadores para ver cómo el tamaño óptimo de lote y el costo anual se reajustan automáticamente si sube la tarifa de flete ($S$) o el costo del metro cuadrado en almacén ($H$):
+                Mueve los deslizadores para ver cómo el tamaño óptimo de lote y el costo anual se reajustan automáticamente si sube la tarifa de flete (<em>S</em>) o el costo del metro cuadrado en almacén (<em>H</em>):
               </p>
 
               <div class="sim-grid-2">
@@ -210,7 +210,7 @@
                     <th>Lote</th>
                     <th>Insumo químico</th>
                     <th>Fecha de ingreso</th>
-                    <th>Existencia Física</th>
+                    <th>Existencia física</th>
                     <th>Costo unitario</th>
                     <th>Caducidad remanente</th>
                     <th>Estado crítico</th>
@@ -238,9 +238,9 @@
                   <tr>
                     <td><strong>Lote 3</strong></td>
                     <td>Colorante reactivo azul marino 3G</td>
-                    <td>Hace 5 días (Nuevo)</td>
+                    <td>Hace 5 días (nuevo)</td>
                     <td>250 kg</td>
-                    <td>$165 MXN/kg (Inflación)</td>
+                    <td>$165 MXN/kg (inflación)</td>
                     <td><strong>85 días restantes</strong></td>
                     <td><span class="sim-badge sim-badge--success">Óptimo</span></td>
                   </tr>
@@ -259,7 +259,7 @@
                 <div class="sim-calc-input" style="flex: 2;">
                   <label for="u2-select-metodo">Método de valuación y despacho físico:</label>
                   <select id="u2-select-metodo" style="width: 100%;">
-                    <option value="">-- Selecciona el método --</option>
+                    <option value="">-- selecciona el método --</option>
                     <option value="peps">PEPS / FIFO (primeras entradas, primeras salidas)</option>
                     <option value="ueps">UEPS / LIFO (últimas entradas, primeras salidas)</option>
                     <option value="promedio">Costo promedio ponderado</option>
@@ -302,7 +302,7 @@
                   <li><strong>Lote semanal:</strong> 8,000 playeras terminadas y embolsadas.</li>
                   <li><strong>Caja de cartón corrugado:</strong> 40 cm (largo) × 30 cm (ancho) × 25 cm (alto).</li>
                   <li><strong>Contenido por caja:</strong> 25 prendas dobladas. Peso bruto por caja = 12.0 kg.</li>
-                  <li><strong>Tarima estándar americana:</strong> 120 cm × 100 cm × 15 cm de alto (Tara: 25 kg).</li>
+                  <li><strong>Tarima estándar americana:</strong> 120 cm × 100 cm × 15 cm de alto (tara: 25 kg).</li>
                   <li><strong>Restricción de altura máxima:</strong> 1.65 m (165 cm) incluyendo tarima.</li>
                   <li><strong>Límite máximo de carga por tarima:</strong> 1,000 kg.</li>
                 </ul>
@@ -329,7 +329,7 @@
                   <div class="sim-calc-input">
                     <label for="u2-calc-peso-tarima">4. Peso bruto por tarima (kg):</label>
                     <input type="number" id="u2-calc-peso-tarima" placeholder="Ej. 745">
-                    <small style="color: var(--text-muted); font-size: 0.72rem;">(Cajas × 12 kg) + 25 kg tarima</small>
+                    <small style="color: var(--text-muted); font-size: 0.72rem;">(cajas × 12 kg) + 25 kg tarima</small>
                   </div>
                 </div>
 

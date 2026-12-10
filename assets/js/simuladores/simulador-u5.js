@@ -59,7 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
         feedbackSistemas.innerHTML = `
           <i class="fas fa-network-wired fa-2x"></i>
           <div>
-            <strong>¡Arquitectura Tecnológica Perfectamente Mapeada! (4/4 Correctas)</strong><br>
+            <strong>¡Arquitectura tecnológica perfectamente mapeada! (4/4 correctas)</strong><br>
             • <strong>WMS:</strong> Controla el inventario físico en tiempo real, ubicaciones de pasillo/rack y listas de picking.<br>
             • <strong>ERP:</strong> Centraliza la contabilidad, cuentas por cobrar y sincroniza los balances financieros.<br>
             • <strong>TMS:</strong> Optimiza las tarifas de transporte, consolida carga y monitorea guías de última milla.<br>
@@ -159,10 +159,10 @@ document.addEventListener('DOMContentLoaded', () => {
         feedbackRed.innerHTML = `
           <i class="fas fa-store-slash fa-2x"></i>
           <div>
-            <strong>¡Estrategia Omnicanal de Máximo Rendimiento! (Red Híbrida Ship-from-Store + CEDIS Central)</strong><br>
-            • <strong>Tiempo de Entrega: Menos de 24 horas</strong> en ciudades con tiendas físicas aprovechando el inventario de piso.<br>
-            • <strong>Reducción del Costo de Última Milla:</strong> Hasta 40% menor al despachar desde la tienda más cercana al cliente en lugar de cruzar el país desde planta.<br>
-            • <strong>Optimización de Inventario:</strong> Disminuye las rebajas de fin de temporada liquidando prendas desde las tiendas mediante pedidos web.
+            <strong>¡Estrategia omnicanal de máximo rendimiento! (red híbrida Ship-from-Store + CEDIS central)</strong><br>
+            • <strong>Tiempo de entrega: Menos de 24 horas</strong> en ciudades con tiendas físicas aprovechando el inventario de piso.<br>
+            • <strong>Reducción del costo de última milla:</strong> Hasta 40% menor al despachar desde la tienda más cercana al cliente en lugar de cruzar el país desde planta.<br>
+            • <strong>Optimización de inventario:</strong> Disminuye las rebajas de fin de temporada liquidando prendas desde las tiendas mediante pedidos web.
           </div>
         `;
         document.getElementById('step-btn-3').classList.add('is-completed');
@@ -171,7 +171,7 @@ document.addEventListener('DOMContentLoaded', () => {
         feedbackRed.innerHTML = `
           <i class="fas fa-triangle-exclamation fa-2x"></i>
           <div>
-            <strong>Red Centralizada desde Fábrica: Lenta e Ineficiente para E-commerce</strong><br>
+            <strong>Red centralizada desde fábrica: Lenta e ineficiente para E-commerce</strong><br>
             Aunque el costo de almacenamiento es bajo, los envíos a clientes foráneos tardan de 4 a 6 días hábiles con fletes costosos, provocando un 38% de abandono de carritos en el sitio web de la marca deportiva.
           </div>
         `;
@@ -180,7 +180,7 @@ document.addEventListener('DOMContentLoaded', () => {
         feedbackRed.innerHTML = `
           <i class="fas fa-info-circle fa-2x"></i>
           <div>
-            <strong>3 CEDIS Regionales Tradicionales: Costo de Capital Elevado</strong><br>
+            <strong>3 CEDIS regionales tradicionales: Costo de capital elevado</strong><br>
             Requiere triplicar el stock de seguridad en cada centro de distribución, elevando considerablemente los costos financieros de almacenamiento para una empresa mediana sin alcanzar la inmediatez de la red de tiendas.
           </div>
         `;
@@ -215,7 +215,7 @@ document.addEventListener('DOMContentLoaded', () => {
         puntaje: document.getElementById('u5-score-circle').textContent
       };
       localStorage.setItem(STORAGE_KEY, JSON.stringify(dataToSave));
-      alert('¡Dictamen técnico de Industria 4.0 y modernización digital guardado exitosamente!');
+      alert('¡Dictamen técnico de industria 4.0 y modernización digital guardado exitosamente!');
       document.getElementById('step-btn-4').classList.add('is-completed');
     });
   }
@@ -245,9 +245,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const scoreTitle = document.getElementById('u5-score-title');
     if (scoreTitle) {
-      if (puntos >= 90) scoreTitle.textContent = 'Dictamen Sobresaliente de Transformación Digital';
-      else if (puntos >= 70) scoreTitle.textContent = 'Dictamen Aprobado con Observaciones';
-      else scoreTitle.textContent = 'Dictamen en Desarrollo';
+      if (puntos >= 90) scoreTitle.textContent = 'Dictamen sobresaliente de transformación digital';
+      else if (puntos >= 70) scoreTitle.textContent = 'Dictamen aprobado con observaciones';
+      else scoreTitle.textContent = 'Dictamen en desarrollo';
     }
   }
 

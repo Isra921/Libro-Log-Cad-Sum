@@ -58,7 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
         feedbackBom.innerHTML = `
           <i class="fas fa-check-circle fa-2x"></i>
           <div>
-            <strong>¡Explosión de Materiales (MRP) 100% Precisa!</strong><br>
+            <strong>¡Explosión de materiales (MRP) 100% precisa!</strong><br>
             • <strong>Mezclilla 14 oz: 27,000 metros</strong> netos a ordenar (considerando 31,200 m brutos con merma del 4% y descontando 4,200 m en stock).<br>
             • <strong>Cinta reflejante 3M: 30,000 metros</strong> netos a ordenar (36,000 m necesarios - 6,000 m en stock).<br>
             • <strong>Cierres reforzados 65 cm: 9,500 piezas</strong> netas a ordenar (12,000 necesarios - 2,500 en bodega).<br>
@@ -148,14 +148,14 @@ document.addEventListener('DOMContentLoaded', () => {
     if (suma === 100) {
       if (parseFloat(pC) > parseFloat(pA) && parseFloat(pC) > parseFloat(pB)) {
         winnerBadge.className = 'sim-badge sim-badge--success';
-        winnerBadge.innerHTML = '<i class="fas fa-trophy"></i> Proveedor Seleccionado: Proveedor C (Mezclillas del Norte - Calidad & JIT)';
+        winnerBadge.innerHTML = '<i class="fas fa-trophy"></i> Proveedor seleccionado: Proveedor C (Mezclillas del Norte - calidad & JIT)';
         document.getElementById('step-btn-2').classList.add('is-completed');
       } else if (parseFloat(pB) >= parseFloat(pA) && parseFloat(pB) >= parseFloat(pC)) {
         winnerBadge.className = 'sim-badge sim-badge--danger';
-        winnerBadge.innerHTML = '<i class="fas fa-triangle-exclamation"></i> Alerta: El Proveedor B gana por precio pero tiene alto riesgo de rotura y defecto';
+        winnerBadge.innerHTML = '<i class="fas fa-triangle-exclamation"></i> Alerta: El proveedor B gana por precio pero tiene alto riesgo de rotura y defecto';
       } else {
         winnerBadge.className = 'sim-badge sim-badge--info';
-        winnerBadge.innerHTML = '<i class="fas fa-check-circle"></i> Proveedor Seleccionado: Proveedor A (Nacional Equilibrado)';
+        winnerBadge.innerHTML = '<i class="fas fa-check-circle"></i> Proveedor seleccionado: Proveedor A (nacional equilibrado)';
         document.getElementById('step-btn-2').classList.add('is-completed');
       }
     } else {
@@ -192,7 +192,7 @@ document.addEventListener('DOMContentLoaded', () => {
         feedbackSla.innerHTML = `
           <i class="fas fa-handshake-angle fa-2x"></i>
           <div>
-            <strong>¡Acuerdo de Nivel de Servicio (SLA) Balanceado y Exitoso!</strong><br>
+            <strong>¡Acuerdo de nivel de servicio (SLA) balanceado y exitoso!</strong><br>
             • <strong>AQL 1.0%:</strong> Blindaje técnico estricto adecuado para uniformes de seguridad industrial (Pemex/CFE).<br>
             • <strong>Penalización del 1.5% diario:</strong> Incentivo disuasorio suficiente para priorizar nuestros despachos sin que el proveedor rechace la firma del contrato.<br>
             • <strong>Crédito comercial a 30 días:</strong> Mantiene la liquidez de Confecciones ESIT mientras convalida el cobro de facturas con los clientes corporativos.
@@ -272,9 +272,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const scoreTitle = document.getElementById('u3-score-title');
     if (scoreTitle) {
-      if (puntos >= 90) scoreTitle.textContent = 'Dictamen Sobresaliente de Abastecimiento';
-      else if (puntos >= 70) scoreTitle.textContent = 'Dictamen Aprobado con Observaciones';
-      else scoreTitle.textContent = 'Dictamen en Desarrollo';
+      if (puntos >= 90) scoreTitle.textContent = 'Dictamen sobresaliente de abastecimiento';
+      else if (puntos >= 70) scoreTitle.textContent = 'Dictamen aprobado con observaciones';
+      else scoreTitle.textContent = 'Dictamen en desarrollo';
     }
   }
 

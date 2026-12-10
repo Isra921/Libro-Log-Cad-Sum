@@ -77,7 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <i class="fas fa-triangle-exclamation fa-lg"></i>
           <div>
             <strong>Diagnóstico preliminar incompleto (${correctas}/5 correctas - ${pct}%)</strong><br>
-            Recuerda: la <em>Logística Interna</em> abarca el flujo dentro de las instalaciones (WIP en pasillos, errores de surtido en empaque); la <em>Cadena de Suministro</em> integra los eslabones externos (proveedores de fibra y clientes departamentales). Revisa tus elecciones e intenta nuevamente.
+            Recuerda: la <em>Logística interna</em> abarca el flujo dentro de las instalaciones (WIP en pasillos, errores de surtido en empaque); la <em>Cadena de suministro</em> integra los eslabones externos (proveedores de fibra y clientes departamentales). Revisa tus elecciones e intenta nuevamente.
           </div>
         `;
       }
@@ -182,17 +182,17 @@ document.addEventListener('DOMContentLoaded', () => {
     // Diagnóstico de Equilibrio Óptimo
     if (realOtif >= 93 && totalLogisticsCost <= 295000 && penaltyCost <= 40000) {
       statusBadge.className = 'sim-badge sim-badge--success';
-      statusBadge.innerHTML = '<i class="fas fa-check-circle"></i> Configuración Óptima Encontrada';
+      statusBadge.innerHTML = '<i class="fas fa-check-circle"></i> Configuración óptima encontrada';
       document.getElementById('step-btn-2').classList.add('is-completed');
     } else if (penaltyCost > 90000) {
       statusBadge.className = 'sim-badge sim-badge--danger';
-      statusBadge.innerHTML = '<i class="fas fa-triangle-exclamation"></i> Crisis de Penalizaciones (OTIF Bajo)';
+      statusBadge.innerHTML = '<i class="fas fa-triangle-exclamation"></i> Crisis de penalizaciones (OTIF bajo)';
     } else if (totalLogisticsCost > 380000) {
       statusBadge.className = 'sim-badge sim-badge--warning';
-      statusBadge.innerHTML = '<i class="fas fa-money-bill-wave"></i> Sobrecosto por Fletes Excesivos';
+      statusBadge.innerHTML = '<i class="fas fa-money-bill-wave"></i> Sobrecosto por fletes excesivos';
     } else {
       statusBadge.className = 'sim-badge sim-badge--info';
-      statusBadge.innerHTML = '<i class="fas fa-sliders"></i> Ajustando Equilibrio Logístico';
+      statusBadge.innerHTML = '<i class="fas fa-sliders"></i> Ajustando equilibrio logístico';
     }
 
     actualizarPuntajeGlobal();
@@ -242,10 +242,10 @@ document.addEventListener('DOMContentLoaded', () => {
         feedbackKpis.innerHTML = `
           <i class="fas fa-check-circle fa-2x"></i>
           <div>
-            <strong>¡Cálculos de KPIs 100% Exactos!</strong><br>
+            <strong>¡Cálculos de KPIs 100% exactos!</strong><br>
             • <strong>OTIF: 70.0%</strong> (7 de 10 pedidos cumplieron fecha y cantidad íntegra simultáneamente).<br>
             • <strong>Fill Rate: 96.0%</strong> (6,530 prendas entregadas de 6,800 pedidas). Demuestra que aunque el volumen entregado fue alto, la experiencia del cliente falló en el 30% de las órdenes.<br>
-            • <strong>Lead Time Promedio: 3.7 días</strong> frente al objetivo contractual de 3.0 días.
+            • <strong>Lead Time promedio: 3.7 días</strong> frente al objetivo contractual de 3.0 días.
           </div>
         `;
         document.getElementById('step-btn-3').classList.add('is-completed');
@@ -255,7 +255,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <i class="fas fa-triangle-exclamation fa-2x"></i>
           <div>
             <strong>Discrepancia en la auditoría de indicadores:</strong><br>
-            ${!otifOk ? '• <em>OTIF:</em> Recuerda que una orden sólo cuenta si la entrega fue "A tiempo" = Sí Y "Completa" = Sí (cuenta cuántas de las 10 filas cumplen ambos criterios).<br>' : '• <em>OTIF:</em> Correcto.<br>'}
+            ${!otifOk ? '• <em>OTIF:</em> Recuerda que una orden sólo cuenta si la entrega fue "A tiempo" = sí Y "Completa" = sí (cuenta cuántas de las 10 filas cumplen ambos criterios).<br>' : '• <em>OTIF:</em> Correcto.<br>'}
             ${!fillOk ? '• <em>Fill Rate:</em> Suma la columna de piezas entregadas y divídela entre la suma de piezas pedidas × 100.<br>' : '• <em>Fill Rate:</em> Correcto.<br>'}
             ${!leadOk ? '• <em>Lead Time:</em> Suma los días de ciclo real de los 10 pedidos y divide entre 10.<br>' : '• <em>Lead Time:</em> Correcto.<br>'}
           </div>
@@ -341,9 +341,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const scoreTitle = document.getElementById('u1-score-title');
     if (scoreTitle) {
-      if (puntos >= 90) scoreTitle.textContent = 'Dictamen Sobresaliente (Acreditado)';
-      else if (puntos >= 70) scoreTitle.textContent = 'Dictamen Aprobado con Observaciones';
-      else scoreTitle.textContent = 'Dictamen en Desarrollo (Requiere ajustes)';
+      if (puntos >= 90) scoreTitle.textContent = 'Dictamen sobresaliente (acreditado)';
+      else if (puntos >= 70) scoreTitle.textContent = 'Dictamen aprobado con observaciones';
+      else scoreTitle.textContent = 'Dictamen en desarrollo (requiere ajustes)';
     }
   }
 

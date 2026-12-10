@@ -216,7 +216,7 @@ document.addEventListener('DOMContentLoaded', () => {
             ${!capasOk ? '• <em>Capas:</em> (altura máxima 165 cm - altura de tarima 15 cm) / altura de caja 25 cm = 150 / 25 = 6 capas.<br>' : '• <em>Capas:</em> Correcto (6 capas).<br>'}
             ${!cajasOk ? '• <em>Cajas/tarima:</em> Multiplica cajas por capa (entre 9 y 10) × 6 capas = entre 54 y 60 cajas.<br>' : '• <em>Cajas/tarima:</em> Correcto.<br>'}
             ${!tarimasOk ? '• <em>Tarimas para el lote:</em> 8,000 prendas / 25 prendas por caja = 320 cajas totales. Divide 320 entre tus cajas por tarima y redondea al entero superior (6 tarimas).<br>' : '• <em>Tarimas:</em> Correcto (6 tarimas).<br>'}
-            ${!pesoOk ? '• <em>Peso bruto:</em> (Cajas por tarima × 12 kg) + 25 kg de peso de la tarima.<br>' : '• <em>Peso bruto:</em> Correcto.<br>'}
+            ${!pesoOk ? '• <em>Peso bruto:</em> (cajas por tarima × 12 kg) + 25 kg de peso de la tarima.<br>' : '• <em>Peso bruto:</em> Correcto.<br>'}
           </div>
         `;
       }
