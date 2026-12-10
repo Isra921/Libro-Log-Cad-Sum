@@ -1,5 +1,5 @@
 {
-  "titulo": "Actividades de Aprendizaje y Simuladores Prácticos",
+  "titulo": "Actividades de aprendizaje y simuladores prácticos",
   "boton_cerrar": "Cerrar ventana",
   "secciones": [
     {
@@ -67,7 +67,7 @@
           "tag": "Simulador y Laboratorio ESIT",
           "reactivos": "Simulador interactivo + 4 Fases",
           "tiempo": "35 min",
-          "titulo": "Simulador y Caso: Empresa 'Textiles del Centro'",
+          "titulo": "Simulador y caso: Empresa 'Textiles del Centro'",
           "descripcion": "Diagnóstico de cuellos de botella, sliders de trade-off de costos, auditoría numérica de pedidos reales y dictamen estratégico.",
           "url": "unidades/unidad-01/actividades/actividad-final.html",
           "icono": "fa-flask",
@@ -149,7 +149,7 @@
           "tag": "Simulador y Laboratorio ESIT",
           "reactivos": "Simulador interactivo + 4 Fases",
           "tiempo": "35 min",
-          "titulo": "Simulador y Caso: Empresa 'Moda ESIT'",
+          "titulo": "Simulador y caso: Empresa 'Moda ESIT'",
           "descripcion": "Cálculo de Lote Económico EOQ con análisis de sensibilidad, prevención de mermas con PEPS y cubicaje normalizado de 8,000 prendas.",
           "url": "unidades/unidad-02/actividades/actividad-final.html",
           "icono": "fa-boxes-stacked",
@@ -162,7 +162,7 @@
       "pestana": "Unidad 3",
       "titulo": "Unidad 3: Cadenas de suministro en la industria textil y del vestido",
       "descripcion": "Simulador de compras y abastecimiento estratégico: explosión de materiales (BOM/MRP), calibración de matriz multicriterio ponderada y acuerdos SLA.",
-      "nota": "Aprende a eliminar mermas y cuellos de botella mediante homologación y Dual Sourcing.",
+      "nota": "Aprende a eliminar mermas y cuellos de botella mediante homologación y dual sourcing.",
       "items": [
         {
           "tag": "Actividad formativa",
@@ -213,7 +213,7 @@
           "tag": "Simulador y Laboratorio ESIT",
           "reactivos": "Simulador interactivo + 4 Fases",
           "tiempo": "35 min",
-          "titulo": "Simulador y Caso: Negocio 'Confecciones ESIT'",
+          "titulo": "Simulador y caso: Negocio 'Confecciones ESIT'",
           "descripcion": "Explosión de requerimientos netos (BOM), matriz multicriterio dinámica para 3 proveedores y negociación contractual de calidad AQL.",
           "url": "unidades/unidad-03/actividades/actividad-final.html",
           "icono": "fa-handshake",
@@ -268,7 +268,7 @@
           "tag": "Simulador y Laboratorio ESIT",
           "reactivos": "Simulador interactivo + 4 Fases",
           "tiempo": "40 min",
-          "titulo": "Simulador y Caso: Empresa 'Exportaciones Textiles ESIT'",
+          "titulo": "Simulador y caso: Empresa 'Exportaciones Textiles ESIT'",
           "descripcion": "Cálculo de flete volumétrico para 8,000 chamarras, simulación modal con contingencias de ruta, selección de CIP/CIF y pedimento A1.",
           "url": "unidades/unidad-04/actividades/actividad-final.html",
           "icono": "fa-ship",
@@ -297,7 +297,7 @@
           "reactivos": "10 reactivos",
           "tiempo": "10 min",
           "titulo": "Actividad 5.2: Tecnologías emergentes",
-          "descripcion": "Reconoce cómo RFID, IoT, Big Data e inteligencia artificial mejoran la operación logística textil.",
+          "descripcion": "Reconoce cómo RFID, IoT, big data e inteligencia artificial mejoran la operación logística textil.",
           "url": "unidades/unidad-05/actividades/actividad-5-2.html",
           "icono": "fa-microchip"
         },
@@ -314,7 +314,7 @@
           "tag": "Simulador y Laboratorio ESIT",
           "reactivos": "Simulador interactivo + 4 Fases",
           "tiempo": "40 min",
-          "titulo": "Simulador y Caso: Empresa 'Innovación Textil ESIT'",
+          "titulo": "Simulador y caso: Empresa 'Innovación Textil ESIT'",
           "descripcion": "Blueprint de arquitectura de sistemas, análisis financiero de Payback para pórticos RFID y simulación de red omnicanal para entrega en 24h.",
           "url": "unidades/unidad-05/actividades/actividad-final.html",
           "icono": "fa-microchip",

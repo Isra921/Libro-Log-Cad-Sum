@@ -133,38 +133,38 @@
   "bibliografia": [
     {
       "tipo": "Básica",
-      "autor": "Álvarez Francisco",
+      "autor": "Álvarez, F.",
       "anio": "2015",
       "titulo": "Soluciones logísticas para optimizar la cadena de suministro",
-      "editorial": "México. Marge Books. ISBN 9788416171897"
+      "editorial": "Marge Books."
     },
     {
       "tipo": "Básica",
-      "autor": "Baca U. G., Cruz V. Cristóbal V.",
+      "autor": "Baca Urbina, G., y Cruz Valderrama, C. V.",
       "anio": "2014",
-      "titulo": "Introducción a la Ingeniería Industrial",
-      "editorial": "México. Editorial Patria. ISBN ebook: 978-607-438-919-7"
+      "titulo": "Introducción a la ingeniería industrial",
+      "editorial": "Grupo Editorial Patria."
     },
     {
       "tipo": "Básica",
-      "autor": "Render B.",
+      "autor": "Render, B., Heizer, J., y Munson, C.",
       "anio": "2017",
       "titulo": "Principios de administración de operaciones",
-      "editorial": "México. Pearson. ISBN 9786073223362"
+      "editorial": "Pearson Educación."
     },
     {
       "tipo": "Básica",
-      "autor": "Sabria Federico",
+      "autor": "Sabria, F.",
       "anio": "2017",
       "titulo": "La cadena de suministro",
-      "editorial": "México. Alfaomega. ISBN 9786076229347"
+      "editorial": "Alfaomega."
     },
     {
       "tipo": "Consulta",
-      "autor": "Vallejos H.",
+      "autor": "Vallejos, H.",
       "anio": "2017",
       "titulo": "Costos modalidad órdenes de producción",
-      "editorial": "Ecuador. UTN. ISBN 978-9942-984-46-3"
+      "editorial": "UTN."
     }
   ],
   "comision": {

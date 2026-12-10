@@ -57,7 +57,7 @@
       "id": "diag-log-04",
       "numero": 4,
       "tipo": "opcion-multiple",
-      "enunciado": "¿En qué consiste el principio de Pareto (80/20) aplicado a la administración de inventarios (Método ABC)?",
+      "enunciado": "¿En qué consiste el principio de Pareto (80/20) aplicado a la administración de inventarios (método ABC)?",
       "obligatoria": true,
       "opciones": [
         { "id": "a", "texto": "El 80% de los artículos representan el 80% del valor total." },
@@ -127,7 +127,7 @@
       "id": "diag-log-09",
       "numero": 9,
       "tipo": "opcion-multiple",
-      "enunciado": "¿Qué busca el sistema de producción Justo a Tiempo (JIT) en una planta de confección?",
+      "enunciado": "¿Qué busca el sistema de producción justo a tiempo (JIT) en una planta de confección?",
       "obligatoria": true,
       "opciones": [
         { "id": "a", "texto": "Mantener almacenes al máximo de su capacidad para prevenir cualquier eventualidad." },
@@ -160,7 +160,7 @@
       "opciones": [
         { "id": "a", "texto": "DDP (Delivered Duty Paid)" },
         { "id": "b", "texto": "CIF (Cost, Insurance and Freight)" },
-        { "id": "c", "texto": "EXW (Ex Works / En Fábrica)" },
+        { "id": "c", "texto": "EXW (Ex Works / en fábrica)" },
         { "id": "d", "texto": "FOB (Free On Board)" }
       ],
       "respuestaCorrecta": "c"
@@ -169,7 +169,7 @@
       "id": "diag-log-12",
       "numero": 12,
       "tipo": "opcion-multiple",
-      "enunciado": "¿Qué función cumple un sistema ERP (Enterprise Resource Planning) en una corporación textil?",
+      "enunciado": "¿Qué función cumple un sistema ERP (enterprise resource planning) en una corporación textil?",
       "obligatoria": true,
       "opciones": [
         { "id": "a", "texto": "Integra todas las áreas operativas (compras, inventarios, producción, finanzas, ventas) en una sola plataforma informática centralizada." },
