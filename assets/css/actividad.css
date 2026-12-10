@@ -58,8 +58,7 @@
   color: var(--text-label);
   font-size: .68rem;
   font-weight: 700;
-  letter-spacing: .14em;
-  text-transform: uppercase;
+  letter-spacing: .02em;
 }
 .a-head__where { font-size: .82rem; color: var(--text-muted); }
 
@@ -69,6 +68,10 @@
   font-weight: 700;
   line-height: 1.2;
   letter-spacing: -.01em;
+}
+.a-head .u-eyebrow {
+  letter-spacing: .04em;
+  text-transform: none;
 }
 .a-purpose {
   margin: 0;
@@ -421,7 +424,6 @@
   gap: 6px;
   color: var(--primary);
   letter-spacing: .02em;
-  text-transform: uppercase;
   font-size: .72rem;
 }
 .a-sidebar-chevron {
@@ -441,8 +443,7 @@
   margin: 0 0 6px;
   font-size: .64rem;
   font-weight: 700;
-  letter-spacing: .12em;
-  text-transform: uppercase;
+  letter-spacing: .04em;
   color: var(--text-label);
 }
 .a-side-card {

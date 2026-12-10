@@ -95,9 +95,9 @@ document.addEventListener('DOMContentLoaded', () => {
         feedbackEoq.innerHTML = `
           <i class="fas fa-check-circle fa-2x"></i>
           <div>
-            <strong>¡Cálculo del Lote Económico 100% Preciso!</strong><br>
-            • <strong>EOQ Óptimo: 5,060 kg</strong> por pedido (equilibrio donde el costo de ordenar iguala al de mantener).<br>
-            • <strong>Punto de Reorden (ROP): 800 kg</strong> (se debe emitir la nueva orden cuando el inventario caiga a este nivel para evitar quiebres durante los 5 días de lead time).<br>
+            <strong>¡Cálculo del lote económico 100% preciso!</strong><br>
+            • <strong>EOQ óptimo: 5,060 kg</strong> por pedido (equilibrio donde el costo de ordenar iguala al de mantener).<br>
+            • <strong>Punto de reorden (ROP): 800 kg</strong> (se debe emitir la nueva orden cuando el inventario caiga a este nivel para evitar quiebres durante los 5 días de lead time).<br>
             • <strong>Frecuencia: 9.5 órdenes al año</strong> (aproximadamente una orden cada 31 días hábiles).
           </div>
         `;
@@ -135,8 +135,8 @@ document.addEventListener('DOMContentLoaded', () => {
         feedbackValuacion.innerHTML = `
           <i class="fas fa-shield-halved fa-2x"></i>
           <div>
-            <strong>¡Excelente selección ingenieril! (Método PEPS / FIFO)</strong><br>
-            Al consumir primero los 200 kg del <em>Lote 1 (Azul Marino)</em> que tenían sólo 15 días de vida útil remanente y completar con 150 kg del <em>Lote 2</em>, se logró:<br>
+            <strong>¡Excelente selección ingenieril! (método PEPS / FIFO)</strong><br>
+            Al consumir primero los 200 kg del <em>lote 1 (azul marino)</em> que tenían sólo 15 días de vida útil remanente y completar con 150 kg del <em>lote 2</em>, se logró:<br>
             • Cero merma por descomposición química o apelmazamiento.<br>
             • Costo de despacho asignado a producción: (200 kg × $120) + (150 kg × $140) = <strong>$45,000 MXN</strong>.<br>
             • Cumplimiento con auditorías de calidad textil y trazabilidad de lotes.
@@ -148,8 +148,8 @@ document.addEventListener('DOMContentLoaded', () => {
         feedbackValuacion.innerHTML = `
           <i class="fas fa-triangle-exclamation fa-2x"></i>
           <div>
-            <strong>¡Alerta Crítica! Pérdida económica por caducidad (Método UEPS / LIFO)</strong><br>
-            Al tomar las últimas entradas (Lote 3 y Lote 2), el <strong>Lote 1 quedó estancado en bodega y venció a los 15 días</strong>.<br>
+            <strong>¡Alerta crítica! Pérdida económica por caducidad (método UEPS / LIFO)</strong><br>
+            Al tomar las últimas entradas (lote 3 y lote 2), el <strong>lote 1 quedó estancado en bodega y venció a los 15 días</strong>.<br>
             • Consecuencia: <strong>Pérdida de $24,000 MXN</strong> en tambos de colorante reactivo descompuesto.<br>
             • En ingeniería textil y manejo de sustancias químicas, el método UEPS está estrictamente desaconsejado debido a la degradación de principios activos.
           </div>
@@ -159,7 +159,7 @@ document.addEventListener('DOMContentLoaded', () => {
         feedbackValuacion.innerHTML = `
           <i class="fas fa-info-circle fa-2x"></i>
           <div>
-            <strong>Costo Promedio Ponderado: Parcialmente viable contablemente pero riesgoso físicamente</strong><br>
+            <strong>Costo promedio ponderado: parcialmente viable contablemente, pero riesgoso físicamente</strong><br>
             Aunque diluye el costo unitario a $142.14 MXN/kg, si en la operación física del almacén no se acompaña de una política estricta de rotación PEPS (FIFO), el lote más antiguo corre alto riesgo de caducar. Selecciona PEPS para asegurar la rotación física del inventario.
           </div>
         `;
@@ -199,7 +199,7 @@ document.addEventListener('DOMContentLoaded', () => {
         feedbackCubicaje.innerHTML = `
           <i class="fas fa-boxes-stacked fa-2x"></i>
           <div>
-            <strong>¡Cálculo de Cubicaje y Paletizado Aprobado!</strong><br>
+            <strong>¡Cálculo de cubicaje y paletizado aprobado!</strong><br>
             • <strong>6 capas de altura</strong> (aprovechando 1.50 m de carga útil + 0.15 m de tarima = 1.65 m máximo).<br>
             • <strong>${cajasTarima} cajas por tarima</strong> (${cajasTarima * 25} prendas por tarima).<br>
             • <strong>6 tarimas requeridas</strong> para consolidar las 8,000 prendas de algodón en 320 cajas.<br>
@@ -213,7 +213,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <i class="fas fa-triangle-exclamation fa-2x"></i>
           <div>
             <strong>Verifica tus dimensiones y conversiones:</strong><br>
-            ${!capasOk ? '• <em>Capas:</em> (Altura máxima 165 cm - Altura de tarima 15 cm) / Altura de caja 25 cm = 150 / 25 = 6 capas.<br>' : '• <em>Capas:</em> Correcto (6 capas).<br>'}
+            ${!capasOk ? '• <em>Capas:</em> (altura máxima 165 cm - altura de tarima 15 cm) / altura de caja 25 cm = 150 / 25 = 6 capas.<br>' : '• <em>Capas:</em> Correcto (6 capas).<br>'}
             ${!cajasOk ? '• <em>Cajas/tarima:</em> Multiplica cajas por capa (entre 9 y 10) × 6 capas = entre 54 y 60 cajas.<br>' : '• <em>Cajas/tarima:</em> Correcto.<br>'}
             ${!tarimasOk ? '• <em>Tarimas para el lote:</em> 8,000 prendas / 25 prendas por caja = 320 cajas totales. Divide 320 entre tus cajas por tarima y redondea al entero superior (6 tarimas).<br>' : '• <em>Tarimas:</em> Correcto (6 tarimas).<br>'}
             ${!pesoOk ? '• <em>Peso bruto:</em> (Cajas por tarima × 12 kg) + 25 kg de peso de la tarima.<br>' : '• <em>Peso bruto:</em> Correcto.<br>'}
@@ -280,9 +280,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const scoreTitle = document.getElementById('u2-score-title');
     if (scoreTitle) {
-      if (puntos >= 90) scoreTitle.textContent = 'Dictamen Sobresaliente de Almacenes';
-      else if (puntos >= 70) scoreTitle.textContent = 'Dictamen Aprobado con Observaciones';
-      else scoreTitle.textContent = 'Dictamen en Desarrollo';
+      if (puntos >= 90) scoreTitle.textContent = 'Dictamen sobresaliente de almacenes';
+      else if (puntos >= 70) scoreTitle.textContent = 'Dictamen aprobado con observaciones';
+      else scoreTitle.textContent = 'Dictamen en desarrollo';
     }
   }
 
