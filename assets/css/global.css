@@ -12,6 +12,8 @@
 html {
   color-scheme: dark;
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  max-width: 100vw;
 }
 
 body {
@@ -20,9 +22,11 @@ body {
   color: var(--text-light);
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   line-height: 1.45;
+  overflow-x: hidden;
+  max-width: 100vw;
 }
 
-img {
+img, video, iframe {
   max-width: 100%;
   height: auto;
 }
@@ -230,38 +234,104 @@ body.pagina-inicio .site-nav .brand-logo {
 
 @media (max-width: 768px) {
   .site-nav {
-    width: calc(100% - 24px);
-    top: 8px;
-    padding: 10px 16px;
-    border-radius: 18px;
-    flex-wrap: wrap;
+    width: calc(100% - 24px) !important;
+    top: 8px !important;
+    left: 50% !important;
+    transform: translate(-50%, 0) !important;
+    padding: 10px 14px !important;
+    border-radius: 18px !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
+    min-height: 56px !important;
+    box-sizing: border-box !important;
   }
-  /* La marca cede espacio para que el botón ☰ quede en la misma fila (antes bajaba a otra
-     línea y la barra, más alta, tapaba el inicio de la página). */
+  .site-nav.is-hidden {
+    transform: translate(-50%, -135%) !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+  .site-nav:hover,
+  .site-nav:focus-within,
+  .site-nav.is-at-top {
+    transform: translate(-50%, 0) !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+  }
   .site-nav .brand {
-    flex: 1 1 0;
-    min-width: 0;
+    flex: 1 1 0% !important;
+    min-width: 0 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+  }
+  .site-nav .brand-text {
+    min-width: 0 !important;
+    overflow: hidden !important;
+  }
+  .site-nav .brand-title {
+    font-size: 0.82rem !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+  .site-nav .brand-sub {
+    font-size: 0.65rem !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
   }
   .site-nav .nav-toggle {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    min-width: 44px;
-    min-height: 44px;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 42px !important;
+    height: 40px !important;
+    min-width: 42px !important;
+    min-height: 40px !important;
+    padding: 0 !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 10px !important;
+    background: transparent !important;
+    color: var(--text-light) !important;
+    font-size: 1.15rem !important;
+    cursor: pointer !important;
+    flex-shrink: 0 !important;
   }
   .site-nav nav {
-    display: none;
-    width: 100%;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
-    margin-top: 10px;
-    padding-top: 10px;
-    border-top: 1px solid var(--border-color);
+    display: none !important;
+    width: 100% !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 4px !important;
+    margin-top: 10px !important;
+    padding-top: 10px !important;
+    border-top: 1px solid var(--border-color) !important;
   }
   .site-nav nav.is-open {
-    display: flex;
+    display: flex !important;
+  }
+  .site-nav nav a {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    width: 100% !important;
+    padding: 10px 14px !important;
+    font-size: 0.92rem !important;
+    border-radius: 10px !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+    color: var(--text-light) !important;
+  }
+  .site-nav nav a:hover,
+  .site-nav nav a.active {
+    background: color-mix(in srgb, var(--primary) 15%, transparent) !important;
+    color: var(--primary) !important;
+  }
+  .site-nav nav a.active::after {
+    display: none !important;
   }
 }
 
@@ -269,6 +339,18 @@ body.pagina-inicio .site-nav .brand-logo {
 body > .container:not(:has(.hero-section)),
 main.container:not(:has(.hero-section)) {
   padding-top: 88px;
+}
+
+@media (max-width: 768px) {
+  body > .container:not(:has(.hero-section)),
+  main.container:not(:has(.hero-section)) {
+    padding-top: 76px;
+  }
+  .container {
+    padding: 0 14px;
+    width: 100%;
+    box-sizing: border-box;
+  }
 }
 
 /* ==========================================================================
@@ -286,7 +368,8 @@ main.container:not(:has(.hero-section)) {
 
 /* En pantallas angostas el texto justificado abre huecos grandes entre palabras. */
 @media (max-width: 600px) {
-  :is(.u-page, .welcome-content, .modal-body) :is(p, li) {
+  :is(.u-page, .welcome-content, .modal-body, .prose, .pe-section-card, .pe-unit-card, .au-texto, .gl__definicion) :is(p, li) {
     text-align: left !important;
+    hyphens: none !important;
   }
 }

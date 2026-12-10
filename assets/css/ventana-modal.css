@@ -129,14 +129,44 @@ body.vm-abierta {
 /* ---------- Responsivo ---------- */
 @media (max-width: 640px) {
   .vm {
-    --vm-relleno: 16px;
+    --vm-relleno: 14px;
     padding: 8px;
   }
+  .vm__dialog {
+    width: 100%;
+    max-height: 92vh;
+    border-radius: 16px;
+  }
   .vm__header {
-    padding: 16px;
+    padding: 14px 16px;
+  }
+  .vm__title {
+    font-size: 1.15rem;
+  }
+  .vm__close {
+    width: 34px;
+    height: 34px;
+    font-size: 0.95rem;
   }
   .vm__tabs {
     padding: 0 8px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    flex-wrap: nowrap;
+    scrollbar-width: none;
+    gap: 4px;
+  }
+  .vm__tabs::-webkit-scrollbar {
+    display: none;
+  }
+  .vm__tab {
+    flex-shrink: 0;
+    white-space: nowrap;
+    padding: 10px 14px;
+    font-size: 0.85rem;
+  }
+  .vm__body {
+    padding: 14px 16px;
   }
 }
 

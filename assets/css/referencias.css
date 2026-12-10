@@ -250,12 +250,26 @@
   font-size: 0.95rem;
   font-weight: 500;
   color: var(--text-light);
-  line-height: 1.5;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .r-card__citation em {
   color: var(--accent);
   font-style: italic;
+}
+
+.r-card__citation a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  overflow-wrap: anywhere;
+  word-break: break-all;
+}
+
+.r-card__citation a:hover {
+  color: var(--accent);
 }
 
 .r-card__desc {

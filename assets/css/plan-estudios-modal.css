@@ -294,3 +294,33 @@
 .pe-biblio-link:hover {
   color: var(--text-light);
 }
+
+@media (max-width: 640px) {
+  .pe-header-action {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+    padding: 12px 14px;
+  }
+  .pe-header-title {
+    justify-content: center;
+  }
+  .pe-btn-download {
+    width: 100%;
+    justify-content: center;
+  }
+  .pe-grid-info {
+    grid-template-columns: 1fr;
+  }
+  .pe-practicas-grid {
+    grid-template-columns: 1fr;
+  }
+  .pe-unit-card {
+    padding: 12px 14px;
+  }
+  .pe-unit-card__head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}

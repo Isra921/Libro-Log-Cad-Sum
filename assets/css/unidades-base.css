@@ -340,3 +340,13 @@ body.u-body {
     transition-duration: .01ms !important;
   }
 }
+
+@media (max-width: 768px) {
+  :root {
+    --u-nav-offset: 92px;
+    --u-gutter: 14px;
+  }
+  .u-page {
+    padding-bottom: 36px;
+  }
+}
